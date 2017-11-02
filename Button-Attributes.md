@@ -1,4 +1,4 @@
-## Text Attributes
+# Text Attributes
 
 | XML Attributes   | Default Android XML Attibutes | Default value                                      | Description                                            |
 |--------------------------|-------------------------------|----------------------------------------------------|--------------------------------------------------------|
@@ -10,7 +10,7 @@
 | `app:cb_textAllCaps`       | `android:textAllCaps`                   | false                                              | If true, sets the button text to upper case.           |
 | `app:cb_textStyle`         | `android:textStyle`                     | normal                                             | Sets style of the button text. Normal, bold or italic. |
 
-## Background Attributes
+# Background Attributes
 
 | Library XML Attributes                  | Default Android XML Attibutes | Default value                   | Description                                                                                         |
 |-----------------------------------------|-------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------|
@@ -26,7 +26,7 @@
 | `app:cb_elevation`                      | `android:elevation`           | 0dp                             | Sets the button elevation/shadow.                                                                   |
 | `app:cb_enabled`                        | `android:enabled`             | true                            | If false, button is disabled.                                                                       |
 
-## Border Attributes
+# Border Attributes
 
 | Library XML Attributes       | Default Android XML Attibutes | Default value                            | Description                                          |
 |------------------------------|-------------------------------|------------------------------------------|------------------------------------------------------|
