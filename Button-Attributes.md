@@ -10,7 +10,7 @@
 | `app:cb_textAllCaps`       | `android:textAllCaps`           | Soon         | false                                              | If true, sets the button text to upper case.           |
 | `app:cb_textStyle`         | `android:textStyle`             | Soon         | normal                                             | Sets style of the button text. Normal, bold or italic. |
 
-## Background Atributtes
+## Background Attributes
 
 | Library XML Attributes                  | Default Android XML Attibutes | Java/ Kotlin | Default value                   | Description                                                                                         |
 |-----------------------------------------|-------------------------------|--------------|---------------------------------|-----------------------------------------------------------------------------------------------------|
