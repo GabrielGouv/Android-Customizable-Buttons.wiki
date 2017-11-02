@@ -17,9 +17,9 @@
 | `app:cb_backgroundColor`                |                               | #cccccc                         | Sets the button normal/enabled state background color.                                              |
 | `app:cb_backgroundColorPressed`         |                               | Background color darkned by 80% | Sets the button pressed/focused state background color.                                             |
 | `app:cb_backgroundColorDisabled`        |                               | #efefef                         | Sets the button disabled state background color.                                                    |
-| `app:cb_backgroundColorOpacity`         |                               | 1                               | Sets the button normal/enabled state background color transparency. A float value between 0 and 1.  |
-| `app:cb_backgroundColorOpacityPressed`  |                               | 1                               | Sets the button pressed/focused state background color transparency. A float value between 0 and 1. |
-| `app:cb_backgroundColorOpacityDisabled` |                               | 1                               | Sets the button disabled state background color transparency. A float value between 0 and 1.        |
+| `app:cb_backgroundOpacity`         |                               | 1                               | Sets the button normal/enabled state background color transparency. A float value between 0 and 1.  |
+| `app:cb_backgroundOpacityPressed`  |                               | 1                               | Sets the button pressed/focused state background color transparency. A float value between 0 and 1. |
+| `app:cb_backgroundOpacityDisabled` |                               | 1                               | Sets the button disabled state background color transparency. A float value between 0 and 1.        |
 | `app:cb_useRippleEffect`                |                               | false                           | If true, sets ripple effect to the button background.                                               |
 | `app:cb_rippleColor`                    |                               | #000000                         | Sets the ripple effect color.                                                                       |
 | `app:cb_rippleOpacity`                  |                               | 0.26                            | Sets the ripple effect transparency. A float value between 0 and 1.                                 |
