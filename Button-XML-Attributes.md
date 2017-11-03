@@ -1,6 +1,6 @@
 # Text Attributes
 
-| XML Attributes   | Default value                                      | Description                                            |
+| XML Attribute   | Default value                                      | Description                                            |
 |--------------------------|----------------------------------------------------|--------------------------------------------------------|
 | `app:cb_textColor`                     | Black or white, depends of button background color | Sets the button normal/enabled state text color.       |
 | `app:cb_textColorPressed`                | Black or white, depends of button background color | Sets the button pressed/focused state text color.      |
@@ -12,7 +12,7 @@
 
 # Background Attributes
 
-| XML Attributes                  | Default value                   | Description                                                                                         |
+| XML Attribute                  | Default value                   | Description                                                                                         |
 |-----------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------|
 | `app:cb_backgroundColor`                        | `#cccccc`                         | Sets the button normal/enabled state background color.                                              |
 | `app:cb_backgroundColorPressed`                 | Background color darkned by 80% | Sets the button pressed/focused state background color.                                             |
@@ -28,7 +28,7 @@
 
 # Border Attributes
 
-| XML Attributes      | Default value                            | Description                                          |
+| XML Attribute      | Default value                            | Description                                          |
 |------------------------------|------------------------------------------|------------------------------------------------------|
 | `cb_borderColor`                     | #000000                                  | Sets the button normal/enabled state border color.   |
 | `cb_borderColorPressed`                   | Same as normal/enabled border color      | Sets the button pressed/focused state border color.  |
