@@ -1,3 +1,5 @@
+Below you can check all of the attributes that you can use in your button. You can also take a look at [**Java/Kotlin Getters and Setters**](https://github.com/GabrielGouv/Android-Customizable-Buttons/wiki/Button-Getters-and-Setters).
+
 # Text Attributes
 
 | XML Attribute   | Default value                                      | Description                                            |
