@@ -12,7 +12,7 @@
 
 # Background Attributes
 
-| Library XML Attributes                  | Default value                   | Description                                                                                         |
+| XML Attributes                  | Default value                   | Description                                                                                         |
 |-----------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------|
 | `app:cb_backgroundColor`                        | #cccccc                         | Sets the button normal/enabled state background color.                                              |
 | `app:cb_backgroundColorPressed`                 | Background color darkned by 80% | Sets the button pressed/focused state background color.                                             |
@@ -28,7 +28,7 @@
 
 # Border Attributes
 
-| Library XML Attributes      | Default value                            | Description                                          |
+| XML Attributes      | Default value                            | Description                                          |
 |------------------------------|------------------------------------------|------------------------------------------------------|
 | `cb_borderColor`                     | #000000                                  | Sets the button normal/enabled state border color.   |
 | `cb_borderColorPressed`                   | Same as normal/enabled border color      | Sets the button pressed/focused state border color.  |
